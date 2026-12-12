@@ -10,6 +10,20 @@ This repository holds three Claude Code skills for writing: plain-talk, write-be
 
 ## Install
 
+### With the skills CLI
+
+This command installs all three skills for your user account:
+
+```sh
+npx skills add betopiabd/skills -g -a claude-code codex -s '*' -y
+```
+
+The command puts the skills in `~/.agents/skills` and links them into `~/.claude/skills`. plain-talk can then read the other two skills from either folder. The same command works in PowerShell. To choose the agents and the skills yourself, leave out `-a`, `-s` and `-y`.
+
+To update, run `npx skills update -g`.
+
+### By hand
+
 Copy the three folders to `~/.claude/skills`:
 
 ```sh
